@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С Днём Матери, Кристина 💐</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --rose: #f8b4d0;
+    --deep-rose: #d6336c;
+    --cream: #fff8f0;
+    --gold: #d4a373;
+    --plum: #4a1e3c;
+  }
+
+  body {
+    font-family: 'Cormorant Garamond', serif;
+    background: linear-gradient(135deg, #2d0a24 0%, #4a1e3c 40%, #6b2a4f 70%, #2d0a24 100%);
+    background-size: 400% 400%;
+    animation: bgShift 20s ease infinite;
+    min-height: 100vh;
+    color: var(--cream);
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  @keyframes bgShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+
+  /* Floating petals */
+  .petals { position: fixed; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; }
+  .petal {
+    position: absolute;
+    top: -50px;
+    font-size: 22px;
+    opacity: 0;
+    animation: fall linear infinite;
+    filter: drop-shadow(0 0 8px rgba(248,180,208,0.6));
+  }
+  @keyframes fall {
+    0% { transform: translateY(-50px) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.9; }
+    90% { opacity: 0.9; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+  }
+
+  /* Main container */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .crown {
+    font-size: 3.5rem;
+    animation: float 3s ease-in-out infinite;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 4px 15px rgba(212,163,115,0.7));
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+
+  .subtitle {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    color: var(--rose);
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    opacity: 0;
+    animation: fadeUp 1.2s ease 0.2s forwards;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 10vw, 6.5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    background: linear-gradient(120deg, #fff 0%, #f8b4d0 40%, #d4a373 70%, #fff 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shine 5s linear infinite, fadeUp 1.4s ease 0.4s both;
+    margin: 10px 0;
+    filter: drop-shadow(0 4px 20px rgba(248,180,208,0.4));
+  }
+  @keyframes shine {
+    to { background-position: 200% center; }
+  }
+
+  .name {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(3rem, 12vw, 8rem);
+    color: var(--rose);
+    text-shadow: 0 0 30px rgba(248,180,208,0.7), 0 0 60px rgba(214,51,108,0.4);
+    margin: 0;
+    animation: fadeUp 1.6s ease 0.6s both, pulse 3s ease-in-out 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { text-shadow: 0 0 30px rgba(248,180,208,0.7), 0 0 60px rgba(214,51,108,0.4); }
+    50% { text-shadow: 0 0 50px rgba(248,180,208,1), 0 0 100px rgba(214,51,108,0.7); }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .scroll-hint {
+    margin-top: 50px;
+    font-size: 1.6rem;
+    color: var(--rose);
+    animation: bounce 2s ease-in-out infinite;
+    opacity: 0;
+    animation-delay: 0.5s;
+    animation-fill-mode: forwards;
+    animation-name: fadeUp, bounce;
+    animation-duration: 1s, 2s;
+    animation-delay: 1.4s, 2.4s;
+    animation-iteration-count: 1, infinite;
+    cursor: pointer;
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+  }
+
+  /* Letter card */
+  .letter-section {
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .letter {
+    max-width: 700px;
+    width: 100%;
+    background: linear-gradient(145deg, rgba(255,248,240,0.97), rgba(255,235,245,0.95));
+    color: var(--plum);
+    padding: 60px 50px;
+    border-radius: 4px 40px 4px 40px;
+    box-shadow:
+      0 30px 80px rgba(0,0,0,0.4),
+      0 0 0 1px rgba(212,163,115,0.3),
+      inset 0 0 60px rgba(248,180,208,0.2);
+    position: relative;
+    transform: rotate(-0.5deg);
+    transition: transform 0.5s ease;
+  }
+  .letter:hover { transform: rotate(0deg) scale(1.01); }
+
+  .letter::before {
+    content: '❦';
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2.5rem;
+    color: var(--gold);
+    background: var(--cream);
+    padding: 0 15px;
+    border-radius: 50%;
+    line-height: 1;
+  }
+
+  .letter h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.8rem;
+    color: var(--deep-rose);
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .letter p {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: #3a152c;
+    font-weight: 500;
+  }
+
+  .letter .signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: var(--deep-rose);
+    text-align: right;
+    margin-top: 25px;
+  }
+
+  /* Reasons section */
+  .reasons {
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .reasons h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    color: var(--cream);
+    margin-bottom: 50px;
+    font-weight: 400;
+    font-style: italic;
+  }
+  .reasons h2 span { color: var(--rose); }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: linear-gradient(160deg, rgba(255,255,255,0.08), rgba(248,180,208,0.12));
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(248,180,208,0.25);
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: left;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--rose), transparent);
+    transform: scaleX(0);
+    transition: transform 0.5s ease;
+  }
+  .card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(248,180,208,0.6);
+    box-shadow: 0 20px 40px rgba(214,51,108,0.3);
+  }
+  .card:hover::before { transform: scaleX(1); }
+
+  .card-icon {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    display: block;
+  }
+  .card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--rose);
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .card p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: rgba(255,248,240,0.85);
+    font-weight: 300;
+  }
+
+  /* Interactive button */
+  .surprise-section {
+    padding: 80px 20px 120px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .surprise-btn {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 20px 50px;
+    background: linear-gradient(135deg, var(--deep-rose), #e8578f);
+    color: #fff;
+    border: none;
+    border-radius: 60px;
+    cursor: pointer;
+    box-shadow: 0 10px 40px rgba(214,51,108,0.5);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .surprise-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, transparent, rgba(255,255,255,0.3), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+  }
+  .surprise-btn:hover {
+    transform: scale(1.06) translateY(-3px);
+    box-shadow: 0 20px 60px rgba(214,51,108,0.7);
+  }
+  .surprise-btn:hover::after { transform: translateX(100%); }
+  .surprise-btn:active { transform: scale(0.98); }
+
+  .surprise-message {
+    max-width: 650px;
+    margin: 40px auto 0;
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.5rem, 4vw, 2.4rem);
+    color: var(--rose);
+    line-height: 1.5;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease;
+    pointer-events: none;
+  }
+  .surprise-message.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  /* Heart burst */
+  .heart-burst {
+    position: fixed;
+    pointer-events: none;
+    font-size: 2rem;
+    z-index: 100;
+    animation: burst 1.5s ease-out forwards;
+  }
+  @keyframes burst {
+    0% { transform: translate(0,0) scale(0); opacity: 1; }
+    100% { transform: translate(var(--tx), var(--ty)) scale(1.5) rotate(var(--rot)); opacity: 0; }
+  }
+
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: rgba(255,248,240,0.5);
+    position: relative;
+    z-index: 2;
+    border-top: 1px solid rgba(248,180,208,0.15);
+  }
+  footer .heart { color: var(--deep-rose); animation: pulse 1.5s infinite; display: inline-block; }
+
+  @media (max-width: 600px) {
+    .letter { padding: 45px 25px; }
+    .letter p { font-size: 1.1rem; }
+    .letter h2 { font-size: 2.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="petals" id="petals"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="crown">👑</div>
+  <div class="subtitle">— с Днём Матери —</div>
+  <h1>Самая лучшая<br>мама на свете</h1>
+  <p class="name">Кристина</p>
+  <div class="scroll-hint" onclick="document.querySelector('.letter-section').scrollIntoView({behavior:'smooth'})">↓</div>
+</section>
+
+<!-- LETTER -->
+<section class="letter-section">
+  <div class="letter">
+    <h2>Дорогая мамочка</h2>
+    <p>
+      Сегодня весь мир говорит слова любви — но даже они кажутся слишком маленькими
+      рядом с тем, что ты для меня значишь.
+    </p>
+    <p>
+      Ты — моё тепло в холодные дни, мой смех в минуты грусти, мой свет, когда вокруг темно.
+      Ты учила меня мечтать смело, любить искренне и никогда не сдаваться.
+      Всё лучшее во мне — это ты.
+    </p>
+    <p>
+      Спасибо за твои объятия, за твою мудрость, за твоё сердце, в котором всегда
+      находится место для меня. Я тебя бесконечно люблю.
+    </p>
+    <p class="signature">С любовью, твой сыночка-корзиночка 💐</p>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section class="reasons">
+  <h2>За что я тебя <span>люблю</span></h2>
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">🌷</span>
+      <h3>За доброту</h3>
+      <p>Твоё сердце — самое большое, что я знаю. Ты умеешь любить так, что рядом становится тепло.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">✨</span>
+      <h3>За силу</h3>
+      <p>Ты справляешься со всем — и всегда с улыбкой. Я восхищаюсь твоей стойкостью каждый день.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🍰</span>
+      <h3>За заботу</h3>
+      <p>Твои объятия — лучшее лекарство. Твой голос — самая родная мелодия на свете.</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🌸</span>
+      <h3>За мудрость</h3>
+      <p>Твои советы — моя карта в жизни. Я всегда знаю: ты подскажешь верный путь.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SURPRISE -->
+<section class="surprise-section">
+  <button class="surprise-btn" id="surpriseBtn">Нажми на меня ♡</button>
+  <p class="surprise-message" id="surpriseMsg">
+    Ты — моя вселенная, мамочка. Пусть каждый твой день будет наполнен
+    радостью, цветами и любовью. Ты этого заслуживаешь. 💖
+  </p>
+</section>
+
+<footer>
+  Сделано с <span class="heart">♥</span> специально для Кристины
+</footer>
+
+<script>
+  // Petals
+  const petalsContainer = document.getElementById('petals');
+  const petalEmojis = ['🌸','🌷','💐','🌹','✨','💗','🌺'];
+  for (let i = 0; i < 25; i++) {
+    const p = document.createElement('div');
+    p.className = 'petal';
+    p.textContent = petalEmojis[Math.floor(Math.random() * petalEmojis.length)];
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDuration = (8 + Math.random() * 10) + 's';
+    p.style.animationDelay = (Math.random() * 10) + 's';
+    p.style.fontSize = (14 + Math.random() * 18) + 'px';
+    petalsContainer.appendChild(p);
+  }
+
+  // Surprise button
+  const btn = document.getElementById('surpriseBtn');
+  const msg = document.getElementById('surpriseMsg');
+  let opened = false;
+
+  btn.addEventListener('click', (e) => {
+    if (!opened) {
+      msg.classList.add('show');
+      btn.textContent = 'Ещё разок ♡';
+      opened = true;
+    }
+    // heart burst
+    const rect = btn.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    const hearts = ['💖','💗','💕','🌷','✨','🌸','💐'];
+    for (let i = 0; i < 18; i++) {
+      const h = document.createElement('div');
+      h.className = 'heart-burst';
+      h.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+      h.style.left = cx + 'px';
+      h.style.top = cy + 'px';
+      h.style.setProperty('--tx', (Math.random() - 0.5) * 500 + 'px');
+      h.style.setProperty('--ty', (Math.random() - 0.7) * 400 + 'px');
+      h.style.setProperty('--rot', (Math.random() - 0.5) * 720 + 'deg');
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 1500);
+    }
+  });
+
+  // Reveal on scroll (simple)
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.card, .letter').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(30px)';
+    el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
