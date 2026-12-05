@@ -559,19 +559,15 @@
     <div class="details">
       <div class="row">
         <span class="ico">📅</span>
-        <div><small>Когда</small><b>31 декабря, 19:00</b></div>
+        <div><small>Когда</small><b>8 декабря, 20:00</b></div>
       </div>
       <div class="row">
         <span class="ico">📍</span>
-        <div><small>Где</small><b>Ярмарка с катком и гирляндами</b></div>
+        <div><small>Где</small><b>Ресторан Чуаньюй</b></div>
       </div>
       <div class="row">
         <span class="ico">☕</span>
-        <div><small>План</small><b>Глинтвейн, каток и фейерверк</b></div>
-      </div>
-      <div class="row">
-        <span class="ico">🎁</span>
-        <div><small>Сюрприз</small><b>Подарок под ёлочкой</b></div>
+        <div><small>План</small><b>Хого, сплетни и прогулка по Арбату</b></div>
       </div>
     </div>
 
@@ -1270,8 +1266,8 @@
      ============================================================ */
   function updateCountdown(){
     const now = new Date();
-    let target = new Date(now.getFullYear(), 11, 31, 19, 0, 0);
-    if (target <= now) target = new Date(now.getFullYear() + 1, 11, 31, 19, 0, 0);
+    let target = new Date(now.getFullYear(), 11, 08, 20, 0, 0);
+    if (target <= now) target = new Date(now.getFullYear() + 1, 11, 08, 20, 0, 0);
 
     const diff  = target - now;
     const days  = Math.floor(diff / 86400000);
