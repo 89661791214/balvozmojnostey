@@ -45,9 +45,6 @@
     <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Сменить тему">
       <i class="fa-solid fa-moon" id="themeIcon"></i>
     </button>
-    <a class="btn btn-sm" href="https://forms.yandex.ru/u/6af12ef5de8ec3b7b1856d70" target="_blank" rel="noopener">
-      Регистрация
-    </a>
   </div>
 </nav>
 
@@ -64,7 +61,7 @@
       </div>
     </div>
   </section>
-  
+
   <!-- RESULTS -->
   <section class="section bg-soft" id="about">
     <h2 class="section-title">Результаты регистрации</h2>
@@ -99,7 +96,7 @@
         <div class="event-head"><span class="event-cat">Когда</span><span class="event-points"><i class="fa-solid fa-calendar"></i></span></div>
         <div class="event-body">
           <h3 class="event-title">Дата и время</h3>
-          <p class="event-desc">Точная дата ещё впереди: мы выбираем между <strong>концом февраля 2027</strong> и <strong>серединой апреля 2027</strong>. Финальный период зависит от количества ваших регистраций и условий площадки.</p>
+          <p class="event-desc">Точная дата ещё впереди: ориентир - <strong>концец февраля 2027</strong>. Финальный период зависит от условий площадки.</p>
           <div class="event-meta"><span><i class="fa-solid fa-clock"></i> вечер</span></div>
         </div>
       </div>
@@ -246,7 +243,27 @@
       <div class="tl-item"><div class="tl-num">5</div><div class="tl-title">Закрытие</div><div class="tl-desc">Торжественная церемония закрытия Бала Возможностей:<strong> вручение благодарственных писем</strong> командам вузов, обращение гостей к участниикам, фотосессия, ддискотека.</div></div>
     </div>
   </section>
+  <!-- VIDEO CAROUSEL -->
+  <section class="section video-section" id="videos">
+    <h2 class="section-title">Видеоматериалы</h2>
+    <p class="section-sub">Смотрите, как проходит бал, и вдохновляйтесь</p>
 
+    <div class="video-carousel">
+      <button class="video-arrow video-arrow-prev" id="videoPrev" aria-label="Предыдущее видео" type="button">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <div class="video-track" id="videoTrack">
+        <!-- Заполняется из ball.js -->
+      </div>
+
+      <button class="video-arrow video-arrow-next" id="videoNext" aria-label="Следующее видео" type="button">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <div class="video-dots" id="videoDots"></div>
+  </section>
   <!-- DRESSCODE -->
   <section class="section" id="dresscode">
     <h2 class="section-title">Дресс-код</h2>
@@ -283,6 +300,21 @@
         </ul>
       </div>
     </div>
+
+    <!-- НОВЫЙ БЛОК -->
+    <div class="dress-note">
+      <div class="dress-note-icon"><i class="fa-solid fa-circle-info"></i></div>
+      <div class="dress-note-body">
+        <h3>Рекомендации по дресс-коду</h3>
+        <p>На онлайн-встрече было много вопросов относительно нарядов на бал. Давайте вместе разберёмся...</p>
+        <p class="dress-note-highlight">
+          <strong>Рекомендация:</strong> у девушек — светлое платье, у молодых людей — тёмный костюм-тройка.
+        </p>
+        <p>Фасон, цвет, размер, стиль — современный или максимально исторический — всё на ваш выбор.</p>
+        <p>Мы даём вам полную свободу в выборе одежды: даже если девушки придут в тёмном, а молодые люди — в светлом, выгонять, конечно же, не будем. Главное условие — выглядеть празднично и удобно для широких и размашистых движений.</p>
+      </div>
+    </div>
+    <!-- /НОВЫЙ БЛОК -->
   </section>
 
   <!-- FAQ -->
@@ -316,23 +348,23 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Как зарегистрироваться? <i class="fa-solid fa-chevron-down"></i></button>
-        <div class="faq-a">Регистрация проходит через Яндекс Формы — ссылка есть в шапке сайта и в блоке «Регистрация». Регистрация открыта до 6 декабря.</div>
+        <div class="faq-a">Регистрация проходит через Яндекс Формы — ссылка есть в шапке сайта и в блоке «Регистрация». Регистрация открыта до 29 ноября.</div>
       </div>
     </div>
   </section>
 
   <!-- REG -->
   <section class="section" id="reg">
-    <h2 class="section-title">Регистрация на бал</h2>
-    <p class="section-sub">Регистрация проходит через Яндекс Формы и открыта до 6 декабря</p>
+    <h2 class="section-title">Регистрация завершена</h2>
+    <p class="section-sub">Спасибо всем, кто успел присоединиться к Балу Возможностей</p>
     <div class="reg-box">
-      <div class="reg-icon"><i class="fa-solid fa-clipboard-list"></i></div>
-      <h3>Заполните форму</h3>
-      <p>Это займёт пару минут. После отправки мы свяжемся с вами и расскажем о дальнейших шагах.</p>
-      <a class="btn reg-btn" href="https://forms.yandex.ru/u/6af12ef5de8ec3b7b1856d70" target="_blank" rel="noopener">
-        <i class="fa-solid fa-arrow-up-right-from-square"></i> Открыть Яндекс Форму
+      <div class="reg-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h3>Набор участников закрыт</h3>
+      <p>Регистрация на Бал Возможностей завершена. Результаты вы можете увидеть в блоках выше на этой странице.</p>
+      <p>Если вы нашли себе партнёра и не успели его зарегистрировать в срок — напишите в личные сообщения в Telegram организатору Бала Возможностей:</p>
+      <a class="btn reg-btn" href="https://t.me/lipochkins" target="_blank" rel="noopener">
+        <i class="fa-brands fa-telegram"></i> @lipochkins
       </a>
-      <p class="reg-hint">Регистрация закрывается <strong>29 ноября</strong></p>
     </div>
   </section>
 
