@@ -71,7 +71,7 @@ function tickCountdown() {
 */
 const BALL_VIDEOS = [
   {
-    src: '1_Znakomstvo_s_platformoy.mp4',
+    src: 'https://github.com/89661791214/balvozmojnostey/releases/download/v1.0.0/1_Znakomstvo_s_platformoy.mp4',
     poster: 'oblozhka_1.png',
     title: 'Время знакомиться c организаторами',
     description: 'Короткое видео о том, каким будет вечер: танцы, музыка и атмосфера и что такое СТАРТ ВОЗМОЖНОСТЕЙ'
