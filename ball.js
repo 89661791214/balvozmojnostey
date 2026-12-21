@@ -71,7 +71,7 @@ function tickCountdown() {
 */
 const BALL_VIDEOS = [
   {
-    src: 'videos/Якутия(3).mp4',
+    src: '1_Znakomstvo_s_platformoy.mp4',
     poster: 'oblozhka_1.png',
     title: 'Время знакомиться c организаторами',
     description: 'Короткое видео о том, каким будет вечер: танцы, музыка и атмосфера и что такое СТАРТ ВОЗМОЖНОСТЕЙ'
